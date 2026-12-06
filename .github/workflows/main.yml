@@ -1,5 +1,5 @@
 
-name: Deploy Landing Page
+name: Deploy Personal Portfolio
 
 on:
   push:
@@ -31,10 +31,10 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Landing Page
+      - name: Upload Personal Portfolio
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./OIBSIPWebDev-L1-LandingPage
+          path: ./OIBSIPWebdev-L1-Personal Portfolio
 
       - name: Deploy to GitHub Pages
         id: deployment
