@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" type="image/png" href="./images/upscalemedia-transformed.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="home">
+
+    <div >
+        <nav class="nav">
+            <div class="logo">
+                <a class="brand" href="./index.html" aria-label="Engy Hesham home">EH<span>.</span></a>
+            </div>
+            <div class="links">
+            <a href="./index.html" class="active">Home</a>
+            <a href="./about.html" class="mobile-hide">About Me</a>
+            <a href="./projects.html">What I Do</a>
+            <a href="./skills.html">Skills</a>
+            <a href="./certifications.html">Certifications</a>
+            <a href="./hobbies.html" class="mobile-hide">Hobbies</a>
+            <a href="./contact.html" class="mobile-hide">Contact Me</a>
+            </div>
+
+        <div class="menu-container">
+            <button class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        <div class="dropdown" id="dropdown">
+            <a href="./index.html" class="active">Home</a>
+            <a href="./about.html">About Me</a>
+            <a href="./projects.html">What I Do</a>
+            <a href="./skills.html">Skills</a>
+            <a href="./certifications.html">Certifications</a>
+            <a href="./hobbies.html">Hobbies</a>
+            <a href="./contact.html">Contact Me</a>
+        </div>
+    </div>
+        </nav>
+    </div>
+
+        <div class="hero">
+            <div class="title">
+                <h4>Hi , I'm <span class="eyebrow-line"></span></h4>
+                <h1>ENGY HESHAM</h1>
+                <p>Wordpress Designer <span>.</span> Front-End Developer <span>.</span> UI/UX Designer</p>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-orbit orbit-one"></div>
+                <div class="visual-orbit orbit-two"></div>
+                <div class="visual-glow"></div>
+                <img src="./images/upscalemedia-transformed.png" alt="Portrait of Engy Hesham" width="540" height="540" fetchpriority="high">
+            </div>
+        </div>
+
+        <div class="btn">
+            <a href="./projects.html" target="_blank">Explore my work <i class="fa-solid fa-arrow-right"></i></a>
+            <div class="secBtn">
+                <a href="./files/WORDPRESS UX UI DESIGNER.pdf" target="_blank" download>View my resume <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+
+        <div class="icons">
+            <div class="social-links" aria-label="Social links">
+                    <a href="https://www.linkedin.com/in/engy-hesham762/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Engyhesh" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <span class="social-note">Let’s connect</span>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        
+const hamburger = document.getElementById("hamburger");
+const dropdown = document.getElementById("dropdown");
+
+hamburger.addEventListener("click", () => {
+
+    dropdown.classList.toggle("active");
+
+    const icon = hamburger.querySelector("i");
+
+    if (dropdown.classList.contains("active")) {
+        icon.classList.replace("fa-bars", "fa-xmark");
+    } else {
+        icon.classList.replace("fa-xmark", "fa-bars");
+    }
+
+});
+
+dropdown.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        dropdown.classList.remove("active");
+
+        const icon = hamburger.querySelector("i");
+        icon.classList.replace("fa-xmark", "fa-bars");
+    });
+});
+
+    </script>
+</body>
+</html>
