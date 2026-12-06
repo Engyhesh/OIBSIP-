@@ -1,5 +1,5 @@
 
-name: Deploy Personal Portfolio
+name: Deploy GitHub Pages Projects
 
 on:
   push:
@@ -31,10 +31,16 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload Personal Portfolio
+      - name: Prepare Website Files
+        run: |
+          mkdir _site
+          cp -R "OIBSIPWebDev-L1-LandingPage" _site/
+          cp -R "OIBSIPWebdev-L1-Personal Portfolio" _site/
+
+      - name: Upload Website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./OIBSIPWebdev-L1-Personal Portfolio
+          path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment
