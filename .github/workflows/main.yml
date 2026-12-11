@@ -33,12 +33,14 @@ jobs:
 
       - name: Prepare Website Files
         run: |
-          mkdir _site
+          mkdir -p _site
+
           cp -R "OIBSIPWebDev-L1-LandingPage" _site/
+          cp -R "OIBSIPWebDev-L1-Temperature Converter Website" _site/
           cp -R "OIBSIPWebdev-L1-Personal Portfolio" _site/
 
       - name: Upload Website
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: ./_site
 
