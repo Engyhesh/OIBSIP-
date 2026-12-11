@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+</head>
+<body>
+    <div class="header">
+        <div class="icon"><i class="fa-duotone fa-solid fa-temperature-half" style="--fa-primary-color: rgb(250, 129, 97); --fa-secondary-color: rgb(250, 129, 97);"></i></div>
+        <div class="title">
+            <h1>Temperature Converter</h1>
+            <p>Convert between Celsius, Fahrenheit and Kelvin.</p>
+        </div>
+    </div>
+    <section>
+        <div class="card">
+            <div class="top">
+                <div class="number">
+                <h3>Enter Temperature:</h3>
+                <input type="number" id="temperature" step="any" placeholder="Enter temperature">
+                </div>
+
+                <div class="degree">
+                    <h3>From:</h3>
+                    <select id="category" name="category">
+                        <option value="celsius">Celsius (°C)</option>
+                        <option value="fahrenheit">Fahrenheit (°F)</option>
+                        <option value="kelvin">Kelvin (K)</option>
+                    </select>
+                </div>
+             </div>
+           <button type="button" id="convertBtn">
+                <i class="fa-solid fa-arrows-rotate"></i> Convert
+            </button>
+
+            
+            <div class="bottomCards">
+                <div class="leftCard">
+                    <i class="fa-regular fa-snowflake"></i>
+                    <h3>Fahrenheit (°F)</h3>
+                    <h1 id="fahrenheitResult">--</h1>
+                </div>
+
+                <div class="centerCard">
+                    <i class="fa-solid fa-temperature-half"></i>
+                    <h3>Celsius (°C)</h3>
+                    <h1 id="celsiusResult">--</h1>
+                </div>
+
+                <div class="rightCard">
+                    <i class="fa-solid fa-atom"></i>
+                    <h3>Kelvin (K)</h3>
+                    <h1 id="kelvinResult">--</h1>
+                </div>
+            </div>
+           
+        </div>
+        <div class="error"></div>
+        <div class="note"></div>
+
+    </section>
+<script src="script.js"></script>
+</body>
+</html>

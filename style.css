@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-image: url("./image/Pastel Winter Sun and Snowflakes.png");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px;
+}
+
+.icon {
+    font-size: 50px;
+    color: rgb(228, 106, 72);
+}
+.title{
+    font-size: 20px;
+}
+
+.card {
+    width: 50%;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px gray;
+}
+.top{
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    padding: 20px;
+}
+
+.number h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.number input {
+    width: 230px;
+    padding: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: solid gray 2px;
+}
+
+.number input:hover{
+    border-color: rgb(96, 185, 230);
+}
+
+.degree h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.degree select{
+    width: 230px;
+    padding: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: solid gray 2px;
+}
+
+.degree select:hover{
+     border-color: rgb(232, 140, 114);
+}
+
+/* ///////////////////////////////////////////////////// */
+
+button {
+    width: 30%;
+    padding: 10px;
+    background-color: #f48849;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+    margin: 20px auto;
+}
+
+button:hover {
+    background-color: #ca7027;
+}
+
+button i {
+    color: white;
+}
+
+i{
+    font-size: 30px;
+    color: rgb(228, 106, 72);
+}
+
+/* //////////////////////////////////////////////////// */
+
+
+i{
+    font-size: 30px;
+    color: rgb(228, 106, 72);
+}
+
+.bottomCards{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 30px;
+    text-align: center;
+}
+
+.leftCard{
+    background-color:rgb(202, 237, 244);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 35%;
+    border-radius: 10px;
+}
+
+.centerCard{
+    background-color:rgb(244, 224, 212);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 35%;
+    border-radius: 10px;
+}
+
+.rightCard{
+    background-color:rgb(241, 218, 250);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 35%;
+    border-radius: 10px;
+}
+
+/* ////////////////////////////////////////////////////// */
+
+.error {
+    color: red;
+    text-align: center;
+    margin: 10px;
+}
+
+.note {
+    color: green;
+    text-align: center;
+    margin: 10px;
+}
